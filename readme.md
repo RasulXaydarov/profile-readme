@@ -6,7 +6,7 @@ __I'm Rasul a passionate frontend developer from Uzbekistan__
 <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rasulxaydarov" alt="rasulxaydarov" /></a>
 
 
-- 🔭  I’m currently working on *social network* for practicing.
+- 🔭  I’m currently going to start *B2Dec* project for practicing. In this project we should able to convert binary to decimal number.
 
 - 🌱 I’m currently learning **Vue.js**
 
